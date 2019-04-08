@@ -24,7 +24,7 @@ class Example(BotPlugin):
                 return
 
             if stream.status == base.STREAM_SUCCESSFULLY_TRANSFERED:
-                yield "Transfer complete successfully"
+                yield "Transfer completed successfully"
                 return
 
 ```
